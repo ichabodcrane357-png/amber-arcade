@@ -28,7 +28,7 @@ From a shell:
 claude plugin install amber-arcade --marketplace ichabodcrane357-png/amber-arcade
 ```
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `ichabodcrane357-png/amber-arcade`, then Add plugin.
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, then Manage plugins. On the Plugins page choose Add marketplace, enter `ichabodcrane357-png/amber-arcade` as the URL and press Sync, then add the amber-arcade plugin.
 
 ## Changing the colors
 

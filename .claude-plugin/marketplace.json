@@ -1,0 +1,5 @@
+{
+  "name": "amber-arcade",
+  "owner": { "name": "Honeysuckle Homestead Supply Co." },
+  "plugins": [{ "name": "amber-arcade", "source": "./" }]
+}
